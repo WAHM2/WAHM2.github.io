@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ركن الألعاب — ألعاب عربية مجانية تلعبها من المتصفح</title>
+<meta name="description" content="ألعاب عربية مجانية تعمل على الجوال والكمبيوتر من المتصفح بدون تثبيت: مزرعة الوادي، آخر فانوس، جود وخزائن الشعر، توتا البسكوتة، Devil's Vaudeville.">
+<meta name="keywords" content="ألعاب عربية, ألعاب مجانية, ألعاب متصفح, مزرعة الوادي, آخر فانوس, جود وخزائن الشعر, توتا البسكوتة">
+<meta name="theme-color" content="#0a1322">
+<meta property="og:title" content="ركن الألعاب">
+<meta property="og:description" content="ألعاب عربية مجانية تلعبها من المتصفح بدون تثبيت.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1322'/%3E%3Crect x='20' y='20' width='24' height='24' fill='%23f4b942' transform='rotate(45 32 32)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"ركن الألعاب","itemListElement":[
+{"@type":"ListItem","position":1,"name":"مزرعة الوادي","url":"farm.html"},
+{"@type":"ListItem","position":2,"name":"آخر فانوس","url":"last-lantern.html"},
+{"@type":"ListItem","position":3,"name":"جود وخزائن الشعر","url":"jood.html"},
+{"@type":"ListItem","position":4,"name":"توتا البسكوتة","url":"toota.html"},
+{"@type":"ListItem","position":5,"name":"Devil's Vaudeville","url":"devils-vaudeville.html"}]}
+</script>
+<style>
+:root{--bg:#080f1d;--bg2:#0f1d35;--bg3:#162a49;--ink:#eef2f8;--mute:#9fb0c9;--line:#22385a;--gold:#f4b942;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;font-size:17px;line-height:1.85;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 480px at 88% -100px,rgba(244,185,66,.13),transparent 70%),radial-gradient(800px 500px at -5% 25%,rgba(70,120,220,.14),transparent 70%),radial-gradient(700px 400px at 60% 95%,rgba(200,70,110,.08),transparent 70%)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(8,15,29,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+.brand{font-family:"Reem Kufi",Tahoma,sans-serif;font-weight:700;font-size:23px;display:flex;align-items:center;gap:10px}
+.brand i{width:13px;height:13px;background:var(--gold);transform:rotate(45deg);display:block;box-shadow:0 0 14px rgba(244,185,66,.7)}
+nav{display:flex;gap:28px;font-size:16px;color:var(--mute)}
+nav a{position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;inset-inline:0;bottom:-2px;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .25s}
+nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
+.hbtn{background:var(--gold);color:#1a1405;font-weight:700;font-size:15px;padding:6px 20px;border-radius:99px}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center;padding:70px 0 60px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(22,42,73,.5);color:var(--gold);font-size:14px;font-weight:700;padding:2px 14px;border-radius:99px;margin-bottom:18px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#46d37a;box-shadow:0 0 8px #46d37a}
+h1{font-family:"Reem Kufi",Tahoma,sans-serif;font-weight:700;font-size:clamp(40px,7vw,72px);line-height:1.2;margin:0 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#f4b942,#ff8a5c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute);font-size:19px;margin:0 0 30px;max-width:29em}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--gold);color:#1a1405;font-weight:700;padding:12px 30px;border-radius:8px;transition:transform .15s,box-shadow .15s;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(244,185,66,.28)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold)}
+.mini{display:flex;gap:26px;margin-top:34px;color:var(--mute);font-size:15px}
+.mini b{display:block;color:var(--ink);font-family:"Reem Kufi",sans-serif;font-size:26px;line-height:1.3}
+.show{position:relative}
+.show::before{content:"";position:absolute;inset:6% 2%;background:radial-gradient(closest-side,rgba(244,185,66,.3),transparent);filter:blur(36px)}
+.stage{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 70px rgba(0,0,0,.65);background:#000}
+.sl{position:absolute;inset:0;display:block;opacity:0;visibility:hidden;transition:opacity .9s,visibility .9s}
+.sl.on{opacity:1;visibility:visible}
+.sl .c{position:absolute;inset:0}
+.sl.on .c{animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.cap{position:absolute;inset-inline:0;bottom:0;z-index:3;padding:56px 22px 18px;background:linear-gradient(transparent,rgba(5,10,20,.88));display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.cap b{font-family:"Reem Kufi",sans-serif;font-size:28px;display:block;line-height:1.2}
+.cap small{color:var(--mute);font-size:14px}
+.cap .go{background:var(--gold);color:#1a1405;font-weight:700;font-size:14px;padding:4px 20px;border-radius:99px;white-space:nowrap}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:18px}
+.dot{width:34px;height:5px;border-radius:9px;border:0;background:var(--line);cursor:pointer;padding:0;transition:background .3s,width .3s}
+.dot.on{background:var(--gold);width:52px}
+.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.art::before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.2) 50%,transparent 60%);transform:translateX(-130%);transition:transform .9s;pointer-events:none}
+.card:hover .art::before{transform:translateX(130%)}
+svg.c{display:block;width:100%;height:100%}
+.band{border-block:1px solid var(--line);background:rgba(15,29,53,.6);overflow:hidden;white-space:nowrap;padding:12px 0;margin:0 -22px}
+.band div{display:inline-flex;gap:46px;animation:mq 34s linear infinite;color:var(--mute);font-family:"Reem Kufi",sans-serif;font-size:19px;padding-inline-start:46px}
+.band span::before{content:"◆";color:var(--gold);margin-inline-end:46px;font-size:11px}
+@keyframes mq{to{transform:translateX(50%)}}
+h2.s{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:36px;line-height:1.3;margin:84px 0 8px}
+.sub{color:var(--mute);margin:0 0 26px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.chip{background:var(--bg2);color:var(--mute);border:1px solid var(--line);padding:4px 20px;border-radius:99px;font:inherit;font-size:15px;cursor:pointer;transition:.2s}
+.chip:hover{color:var(--ink);border-color:var(--gold)}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1a1405;border-color:var(--gold);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{position:relative;background:linear-gradient(180deg,var(--bg2),#0c1830);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--ac,var(--gold));box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 0 1px var(--ac,var(--gold)),0 0 50px -12px var(--ac,var(--gold))}
+.card[hidden]{display:none}
+.card.big{grid-column:1/-1;flex-direction:row}
+.card.big .art{flex:1.4;aspect-ratio:auto;min-height:340px}
+.card.big .info{flex:1;justify-content:center;padding:30px}
+.card.big h3{font-size:36px}
+.art{position:relative;aspect-ratio:16/10;overflow:hidden;background:#000}
+.art svg{transition:transform .6s}
+.card:hover .art svg{transform:scale(1.07)}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(8,15,29,.6));pointer-events:none}
+.badge{position:absolute;top:14px;inset-inline-start:14px;z-index:2;background:rgba(8,15,29,.8);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:0 14px;font-size:13px;font-weight:700;color:var(--ac,var(--gold))}
+.play{position:absolute;z-index:2;inset-inline-end:16px;bottom:14px;width:52px;height:52px;border-radius:50%;background:var(--ac,var(--gold));display:grid;place-items:center;opacity:0;transform:scale(.7);transition:.3s;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.play::before{content:"";border-inline-start:15px solid #111;border-block:9px solid transparent;margin-inline-end:-4px;transform:scaleX(-1)}
+.card:hover .play{opacity:1;transform:scale(1)}
+.info{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.info h3{font-family:"Reem Kufi",Tahoma,sans-serif;font-size:29px;line-height:1.3;margin:0 0 6px}
+.info p{color:var(--mute);margin:0 0 14px;font-size:16px;line-height:1.8}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tags span{font-size:13px;border:1px solid var(--line);color:var(--mute);padding:0 12px;border-radius:99px}
+.info .btn{margin-top:auto;align-self:flex-start;background:var(--ac,var(--gold));color:#111;position:static}
+.info .btn::after{content:"";position:absolute;inset:0}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat div{padding:26px;border:1px solid var(--line);border-radius:14px;background:rgba(15,29,53,.55)}
+.feat svg{width:40px;height:40px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.feat b{display:block;font-family:"Reem Kufi",sans-serif;font-size:22px}
+.feat span{color:var(--mute);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.steps div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px;color:var(--mute);font-size:16px;position:relative;overflow:hidden}
+.steps b{display:block;color:var(--ink);font-family:"Reem Kufi",sans-serif;font-size:22px;margin-bottom:4px}
+.steps span{position:absolute;top:6px;inset-inline-end:16px;font-family:"Reem Kufi",sans-serif;font-size:56px;color:rgba(255,255,255,.06);line-height:1}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--mute)}
+.final{margin-top:84px;border:1px solid var(--line);border-radius:20px;padding:46px 28px;text-align:center;background:radial-gradient(500px 200px at 50% 0,rgba(244,185,66,.16),transparent),var(--bg2)}
+.final h2{font-family:"Reem Kufi",sans-serif;font-size:34px;margin:0 0 8px}
+.final p{color:var(--mute);margin:0 0 22px}
+footer{margin-top:60px;border-top:1px solid var(--line);padding:30px 0 46px;color:var(--mute);font-size:15px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer nav{gap:18px;flex-wrap:wrap;font-size:15px}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+/* حركات داخل الصور */
+.fy{animation:fy 3.2s ease-in-out infinite}@keyframes fy{50%{transform:translateY(-7px)}}
+.dr{animation:dr 50s linear infinite alternate}@keyframes dr{to{transform:translateX(70px)}}
+.tw{animation:tw 2.6s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}
+.fl{animation:fl 1.5s ease-in-out infinite}@keyframes fl{0%,100%{opacity:1}50%{opacity:.7}}
+.rt{transform-box:fill-box;transform-origin:center;animation:rt 9s linear infinite}@keyframes rt{to{transform:rotate(360deg)}}
+@media (max-width:860px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:40px;gap:30px}.cap b{font-size:21px}.cap{padding-top:40px}.grid{grid-template-columns:1fr}.card.big{flex-direction:column}.card.big .art{min-height:0;aspect-ratio:16/10;flex:none}.card.big h3{font-size:30px}.feat,.steps{grid-template-columns:1fr}h2.s{font-size:30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<filter id="gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="gs" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.2"/></filter>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0"/></filter>
+<radialGradient id="vig" cx=".5" cy=".5" r=".78"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<path id="heart" d="M4 0h8v4H4zM20 0h8v4h-8zM0 4h32v12H0zM4 16h24v4H4zM8 20h16v4H8zM12 24h8v4h-8z"/>
+
+<!-- ================= مزرعة الوادي ================= -->
+<symbol id="farm" viewBox="0 0 640 400">
+<defs>
+<linearGradient id="f-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7fd0"/><stop offset=".55" stop-color="#8fcdf0"/><stop offset="1" stop-color="#ffe3a0"/></linearGradient>
+<radialGradient id="f-sun"><stop offset="0" stop-color="#fffbe0"/><stop offset=".35" stop-color="#ffe9a0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/></radialGradient>
+<linearGradient id="f-fld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cb85a"/><stop offset="1" stop-color="#2c7438"/></linearGradient>
+<linearGradient id="f-wat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4c9fd6"/><stop offset="1" stop-color="#8ed0f2"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="url(#f-sky)"/>
+<circle cx="500" cy="112" r="130" fill="url(#f-sun)"/>
+<circle cx="500" cy="112" r="32" fill="#fffbe0"/>
+<g fill="#fff6c9" opacity=".12"><path d="M500 112L120 400H260Z"/><path d="M500 112L330 400H430Z"/><path d="M500 112L560 400H640Z"/></g>
+<g fill="#fff" opacity=".95"><g class="dr"><ellipse cx="120" cy="78" rx="54" ry="15"/><ellipse cx="152" cy="64" rx="36" ry="15"/><ellipse cx="96" cy="68" rx="26" ry="11"/></g><g class="dr" style="animation-duration:70s"><ellipse cx="360" cy="48" rx="46" ry="12"/><ellipse cx="386" cy="38" rx="26" ry="10"/></g><ellipse cx="590" cy="186" rx="36" ry="9" opacity=".6"/></g>
+<g stroke="#2a3b55" stroke-width="2" fill="none" stroke-linecap="round" class="fy"><path d="M250 100q6-7 12 0q6-7 12 0"/><path d="M290 126q5-6 10 0q5-6 10 0"/><path d="M222 130q4-5 8 0q4-5 8 0"/></g>
+<path d="M0 232L80 158L150 214L240 128L340 218L440 150L540 214L640 164V270H0Z" fill="#a9c8e6"/>
+<path d="M0 246L100 188L200 236L300 182L420 240L520 196L640 238V280H0Z" fill="#7fb4a6"/>
+<path d="M0 238Q130 168 270 226T470 214T640 222V400H0Z" fill="#8cc97a"/>
+<!-- طاحونة -->
+<g><polygon points="556,226 562,170 570,170 576,226" fill="#efe3c8"/><polygon points="552,172 566,152 580,172" fill="#b85a35"/><g class="rt"><path d="M566 160L566 122M566 160L566 198M566 160L528 160M566 160L604 160" stroke="#7a4a2a" stroke-width="3"/><path d="M562 122h8v22h-8zM562 176h8v22h-8zM530 156h22v8h-22zM580 156h22v8h-22z" fill="#f8f1de" opacity=".9"/></g></g>
+<path d="M0 262Q160 236 320 258T660 246V276Q500 292 320 280T0 288Z" fill="url(#f-wat)"/>
+<path d="M60 268q30-5 60 0M300 270q40-6 80 0M470 262q30-5 60 0" stroke="#fff" stroke-width="2" opacity=".6" fill="none"/>
+<path d="M0 272Q160 248 330 270T640 262V400H0Z" fill="url(#f-fld)"/>
+<g stroke="#235e2d" stroke-width="4" opacity=".5"><path d="M320 270L-160 400M320 270L-40 400M320 270L90 400M320 270L210 400M320 270L320 400M320 270L430 400M320 270L550 400M320 270L680 400M320 270L800 400"/></g>
+<g stroke="#9be86a" stroke-width="8" stroke-linecap="round" stroke-dasharray="0 17"><path d="M320 290L-120 400"/><path d="M320 290L-10 400"/><path d="M320 290L100 400"/><path d="M320 290L212 400"/><path d="M320 290L430 400"/><path d="M320 290L540 400"/><path d="M320 290L660 400"/></g>
+<!-- منزل -->
+<g><rect x="64" y="204" width="116" height="76" fill="#f6deac"/><rect x="146" y="204" width="34" height="76" fill="#d9bd88"/><path d="M52 210L122 152L192 210Z" fill="#c25c32"/><path d="M122 152L192 210H160Z" fill="#9c441f"/><rect x="152" y="160" width="14" height="30" fill="#8b5a3c"/><circle cx="159" cy="150" r="6" fill="#fff" opacity=".6" class="tw"/><rect x="86" y="226" width="28" height="28" fill="#8fd0f0" stroke="#6b4423" stroke-width="3"/><path d="M100 226V254M86 240H114" stroke="#6b4423" stroke-width="2"/><rect x="128" y="236" width="26" height="44" rx="2" fill="#6b4423"/><circle cx="148" cy="260" r="2" fill="#f4c542"/></g>
+<!-- إسطبل -->
+<g><rect x="436" y="190" width="126" height="90" fill="#c8452a"/><rect x="520" y="190" width="42" height="90" fill="#9c3320"/><path d="M424 198L499 138L574 198Z" fill="#8c2c1a"/><rect x="474" y="220" width="48" height="60" fill="#f6ead0"/><path d="M474 220L522 280M522 220L474 280" stroke="#c8452a" stroke-width="5"/><circle cx="499" cy="174" r="10" fill="#f6ead0"/><path d="M499 164V184M489 174H509" stroke="#c8452a" stroke-width="2"/></g>
+<!-- شجرة -->
+<g><rect x="316" y="204" width="15" height="58" fill="#6b4423"/><circle cx="324" cy="184" r="36" fill="#2c7a38"/><circle cx="300" cy="202" r="24" fill="#3a8f46"/><circle cx="350" cy="202" r="24" fill="#3a8f46"/><circle cx="332" cy="170" r="14" fill="#4aa556"/><g fill="#e53935"><circle cx="310" cy="188" r="4"/><circle cx="338" cy="180" r="4"/><circle cx="330" cy="208" r="4"/><circle cx="352" cy="198" r="4"/></g></g>
+<g stroke="#8b5a3c" stroke-width="6" stroke-linecap="round"><path d="M196 296V266M236 296V266M276 296V266M366 296V266M406 296V266M196 274H276M196 288H276M366 274H406M366 288H406"/></g>
+<!-- دجاجة -->
+<g><ellipse cx="398" cy="332" rx="14" ry="10" fill="#fff"/><circle cx="410" cy="324" r="7" fill="#fff"/><path d="M416 324l7 2-7 2z" fill="#f4a21c"/><path d="M408 316q2-6 6 0" stroke="#e53935" stroke-width="3" fill="none"/><circle cx="412" cy="323" r="1.5" fill="#111"/><path d="M392 322l-6-5 8 1z" fill="#eee"/></g>
+<!-- يقطين وزهور -->
+<g><ellipse cx="86" cy="366" rx="24" ry="18" fill="#f08a24"/><path d="M86 348V384M72 352Q70 366 76 382M100 352Q102 366 96 382" stroke="#cc6a10" stroke-width="2" fill="none"/><path d="M84 346q6-10 12 0" stroke="#2c7438" stroke-width="5" fill="none"/><ellipse cx="128" cy="382" rx="17" ry="13" fill="#f6a03a"/></g>
+<g><rect x="560" y="316" width="5" height="34" fill="#2c7438"/><circle cx="562" cy="312" r="14" fill="#f7c52c"/><circle cx="562" cy="312" r="5.5" fill="#6b4423"/><rect x="590" y="330" width="5" height="30" fill="#2c7438"/><circle cx="592" cy="326" r="12" fill="#ff8aa6"/><circle cx="592" cy="326" r="4.5" fill="#fff3a8"/></g>
+<!-- مزارع -->
+<g><ellipse cx="262" cy="350" rx="28" ry="6" fill="#000" opacity=".22"/><rect x="250" y="320" width="22" height="28" rx="5" fill="#2f66b5"/><rect x="250" y="332" width="22" height="5" fill="#1f4a8c"/><circle cx="261" cy="310" r="11" fill="#f1c08a"/><ellipse cx="261" cy="303" rx="21" ry="5" fill="#e8c35a"/><path d="M250 303Q261 288 272 303Z" fill="#e8c35a"/><path d="M272 326L290 312" stroke="#8b5a3c" stroke-width="3.5" stroke-linecap="round"/><path d="M286 308l14 7" stroke="#b6bfcc" stroke-width="4" stroke-linecap="round"/></g>
+<!-- واجهة اللعبة -->
+<g font-family="Tajawal,Tahoma,sans-serif" font-weight="700">
+<rect x="14" y="14" width="140" height="30" rx="15" fill="#2a1a0e" opacity=".82"/><circle cx="34" cy="29" r="9" fill="#f7c52c" stroke="#b8860b" stroke-width="2"/><text x="52" y="35" font-size="16" fill="#fff6d6">٣٬٢٥٠</text>
+<rect x="486" y="14" width="140" height="30" rx="15" fill="#2a1a0e" opacity=".82"/><text x="556" y="35" font-size="15" fill="#fff6d6" text-anchor="middle">اليوم ١٢ · الصيف</text>
+<g fill="#2a1a0e" opacity=".85"><rect x="200" y="356" width="240" height="38" rx="9"/></g>
+<g fill="#4a3220" stroke="#c9a14a" stroke-width="2"><rect x="206" y="360" width="30" height="30" rx="5"/><rect x="240" y="360" width="30" height="30" rx="5"/><rect x="274" y="360" width="30" height="30" rx="5" stroke="#fff3a8" stroke-width="3"/><rect x="308" y="360" width="30" height="30" rx="5"/><rect x="342" y="360" width="30" height="30" rx="5"/><rect x="376" y="360" width="30" height="30" rx="5"/><rect x="410" y="360" width="26" height="30" rx="5" opacity="0"/></g>
+<path d="M214 384l14-16 4 4-14 16z" fill="#b6bfcc"/><path d="M250 368h18v6l-9 14-9-14z" fill="#8b5a3c"/><circle cx="289" cy="375" r="8" fill="#e53935"/><path d="M350 384l14-14" stroke="#c9a14a" stroke-width="4"/><circle cx="391" cy="375" r="8" fill="#f08a24"/>
+</g>
+<rect width="640" height="400" fill="url(#vig)"/>
+</symbol>
+
+<!-- ================= آخر فانوس ================= -->
+<symbol id="lantern" viewBox="0 0 640 400" shape-rendering="crispEdges">
+<defs>
+<linearGradient id="l-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04061a"/><stop offset=".6" stop-color="#141c58"/><stop offset="1" stop-color="#3a2a6e"/></linearGradient>
+<radialGradient id="l-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd36b" stop-opacity=".95"/><stop offset=".45" stop-color="#ff9a3c" stop-opacity=".38"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+<linearGradient id="l-fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a5aa8" stop-opacity="0"/><stop offset="1" stop-color="#6a5aa8" stop-opacity=".45"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="url(#l-sky)"/>
+<g fill="#fff"><rect class="tw" x="40" y="40" width="4" height="4"/><rect class="tw" style="animation-delay:-1s" x="120" y="92" width="4" height="4"/><rect class="tw" x="210" y="28" width="6" height="6"/><rect class="tw" style="animation-delay:-2s" x="300" y="64" width="4" height="4"/><rect class="tw" x="420" y="34" width="4" height="4"/><rect class="tw" style="animation-delay:-.5s" x="580" y="84" width="6" height="6"/><rect class="tw" x="470" y="110" width="4" height="4"/><rect class="tw" x="68" y="150" width="4" height="4"/><rect class="tw" style="animation-delay:-1.5s" x="360" y="120" width="4" height="4"/></g>
+<!-- هلال -->
+<circle cx="528" cy="76" r="70" fill="#f6e7a8" opacity=".14" filter="url(#gl)"/>
+<g fill="#f6e7a8"><rect x="516" y="44" width="32" height="8"/><rect x="500" y="52" width="24" height="8"/><rect x="492" y="60" width="16" height="32"/><rect x="500" y="92" width="24" height="8"/><rect x="516" y="100" width="32" height="8"/><rect x="532" y="92" width="16" height="8"/><rect x="532" y="52" width="16" height="8"/></g>
+<!-- أفق بعيد: قباب ومآذن -->
+<g fill="#1a2266">
+<rect x="0" y="220" width="640" height="100"/>
+<rect x="40" y="188" width="64" height="40"/><rect x="48" y="172" width="48" height="16"/><rect x="56" y="160" width="32" height="12"/><rect x="64" y="152" width="16" height="8"/><rect x="70" y="136" width="4" height="16"/>
+<rect x="150" y="150" width="16" height="80"/><rect x="146" y="140" width="24" height="10"/><rect x="152" y="128" width="12" height="12"/><rect x="156" y="116" width="4" height="12"/>
+<rect x="250" y="196" width="80" height="40"/><rect x="262" y="180" width="56" height="16"/><rect x="274" y="168" width="32" height="12"/><rect x="284" y="158" width="12" height="10"/>
+<rect x="420" y="144" width="16" height="90"/><rect x="416" y="134" width="24" height="10"/><rect x="422" y="122" width="12" height="12"/><rect x="426" y="110" width="4" height="12"/>
+<rect x="470" y="190" width="72" height="44"/><rect x="480" y="174" width="52" height="16"/><rect x="490" y="162" width="32" height="12"/><rect x="500" y="152" width="12" height="10"/><rect x="504" y="140" width="4" height="12"/>
+<rect x="590" y="170" width="50" height="60"/>
+</g>
+<g fill="#ffd36b" opacity=".85"><rect x="62" y="200" width="6" height="8"/><rect x="154" y="170" width="4" height="6"/><rect x="278" y="210" width="6" height="8"/><rect x="424" y="170" width="4" height="6"/><rect x="496" y="206" width="6" height="8"/><rect x="606" y="190" width="6" height="8"/></g>
+<!-- طبقة ثانية: أعمدة وأقواس -->
+<g fill="#0c1240"><rect x="0" y="236" width="640" height="90"/><rect x="30" y="170" width="44" height="170"/><rect x="170" y="170" width="44" height="170"/><rect x="30" y="152" width="184" height="22"/><rect x="430" y="140" width="44" height="200"/><rect x="590" y="140" width="44" height="200"/><rect x="430" y="120" width="204" height="24"/></g>
+<g fill="#050818"><rect x="82" y="196" width="80" height="150"/><rect x="90" y="184" width="64" height="12"/><rect x="98" y="174" width="48" height="10"/><rect x="106" y="166" width="32" height="8"/><rect x="482" y="170" width="100" height="170"/><rect x="490" y="158" width="84" height="12"/><rect x="498" y="148" width="68" height="10"/><rect x="506" y="140" width="52" height="8"/></g>
+<!-- فوانيس معلّقة -->
+<g><rect x="244" y="0" width="2" height="48" fill="#3a3f7a"/><rect x="238" y="48" width="14" height="18" fill="#ffc43a" class="fl"/><rect x="236" y="46" width="18" height="4" fill="#6b4a1a"/><circle cx="245" cy="58" r="26" fill="#ffb938" opacity=".25" filter="url(#gl)"/>
+<rect x="398" y="0" width="2" height="34" fill="#3a3f7a"/><rect x="392" y="34" width="14" height="18" fill="#ffc43a" class="fl" style="animation-delay:-.7s"/><rect x="390" y="32" width="18" height="4" fill="#6b4a1a"/><circle cx="399" cy="44" r="26" fill="#ffb938" opacity=".25" filter="url(#gl)"/></g>
+<rect y="260" width="640" height="80" fill="url(#l-fog)"/>
+<circle cx="322" cy="254" r="240" fill="url(#l-glow)" class="fl"/>
+<!-- أرضية -->
+<rect y="320" width="640" height="80" fill="#2b3174"/><rect y="320" width="640" height="8" fill="#4650a8"/><rect y="328" width="640" height="4" fill="#1d2354"/>
+<g stroke="#1a1f52" stroke-width="4"><path d="M0 356H640M0 388H640"/><path d="M58 332V356M178 332V356M298 332V356M418 332V356M538 332V356M118 356V388M238 356V388M358 356V388M478 356V388M598 356V388"/></g>
+<g fill="#3c8f6a"><rect x="30" y="316" width="8" height="6"/><rect x="214" y="316" width="12" height="6"/><rect x="470" y="316" width="8" height="6"/><rect x="564" y="316" width="12" height="6"/></g>
+<!-- شخصية -->
+<g>
+<rect x="288" y="240" width="48" height="44" fill="#2d52d0"/><rect x="288" y="270" width="48" height="8" fill="#1d3a9a"/>
+<rect x="280" y="244" width="8" height="36" fill="#1d3a9a"/><rect x="272" y="256" width="8" height="28" fill="#183084"/>
+<rect x="288" y="284" width="16" height="36" fill="#22408e"/><rect x="320" y="284" width="16" height="36" fill="#22408e"/><rect x="284" y="316" width="24" height="6" fill="#4a2a14"/><rect x="316" y="316" width="24" height="6" fill="#4a2a14"/>
+<rect x="296" y="212" width="32" height="28" fill="#f1c27d"/><rect x="292" y="204" width="40" height="10" fill="#1d3a9a"/><rect x="288" y="212" width="8" height="20" fill="#1d3a9a"/><rect x="300" y="196" width="24" height="8" fill="#2d52d0"/>
+<rect x="318" y="220" width="5" height="7" fill="#111"/><rect x="324" y="232" width="6" height="2" fill="#9c5a2a"/>
+<rect x="336" y="252" width="20" height="8" fill="#2d52d0"/>
+<g class="fl"><rect x="356" y="236" width="4" height="22" fill="#6b4a1a"/><rect x="344" y="258" width="28" height="34" fill="#ffc43a"/><rect x="348" y="262" width="20" height="26" fill="#fff4b0"/><rect x="340" y="254" width="36" height="6" fill="#6b4a1a"/><rect x="340" y="290" width="36" height="6" fill="#6b4a1a"/></g>
+</g>
+<g fill="#ffd36b"><rect class="tw" x="366" y="224" width="4" height="4"/><rect class="tw" style="animation-delay:-1s" x="384" y="246" width="4" height="4"/><rect class="tw" x="350" y="210" width="4" height="4"/><rect class="tw" style="animation-delay:-.4s" x="262" y="240" width="4" height="4"/><rect class="tw" style="animation-delay:-1.8s" x="410" y="280" width="4" height="4"/></g>
+<!-- أعداء -->
+<g fill="#000"><rect x="548" y="264" width="52" height="56"/><rect x="540" y="284" width="8" height="24"/><rect x="600" y="284" width="8" height="24"/><rect x="552" y="252" width="8" height="12"/><rect x="588" y="252" width="8" height="12"/></g>
+<g fill="#ff3b3b"><rect x="558" y="280" width="9" height="9"/><rect x="580" y="280" width="9" height="9"/></g>
+<g fill="#000"><rect x="22" y="290" width="44" height="30"/><rect x="28" y="282" width="8" height="8"/><rect x="52" y="282" width="8" height="8"/></g>
+<g fill="#ff3b3b"><rect x="32" y="298" width="6" height="6"/><rect x="50" y="298" width="6" height="6"/></g>
+<!-- واجهة -->
+<g transform="translate(16 14) scale(.75)" fill="#ff4a5a"><use href="#heart"/><use href="#heart" x="40"/><use href="#heart" x="80"/><use href="#heart" x="120" fill="#3a2a55"/></g>
+<g font-family="Tajawal,Tahoma,sans-serif" font-weight="700"><text x="624" y="34" font-size="20" fill="#fff4b0" text-anchor="end">٠٠١٢٥٠</text><text x="624" y="52" font-size="12" fill="#9fb0e0" text-anchor="end">النقاط</text></g>
+<rect x="16" y="52" width="96" height="8" fill="#1a1f52"/><rect x="16" y="52" width="68" height="8" fill="#ffc43a"/>
+<rect width="640" height="400" fill="url(#vig)"/>
+</symbol>
+
+<!-- ================= جود وخزائن الشعر ================= -->
+<symbol id="jood" viewBox="0 0 640 400">
+<defs>
+<linearGradient id="j-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e0f38"/><stop offset="1" stop-color="#5c2a58"/></linearGradient>
+<radialGradient id="j-lamp"><stop offset="0" stop-color="#ffd98a" stop-opacity=".85"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+<pattern id="j-bk" width="96" height="84" patternUnits="userSpaceOnUse" patternTransform="translate(0 60)"><rect width="96" height="84" fill="#1a0c08"/><rect x="2" y="14" width="14" height="70" fill="#c4456b"/><rect x="17" y="26" width="12" height="58" fill="#2f8f9d"/><rect x="30" y="8" width="16" height="76" fill="#e6a23c"/><rect x="47" y="22" width="11" height="62" fill="#7a5bd0"/><rect x="59" y="16" width="14" height="68" fill="#4aa56e"/><rect x="74" y="30" width="12" height="54" fill="#d9573b"/><rect x="87" y="20" width="9" height="64" fill="#c9a14a"/><path d="M2 30h14M30 20h16M59 28h14M74 42h12" stroke="#fff" stroke-opacity=".4" stroke-width="2"/><path d="M17 40h12M47 34h11" stroke="#ffd98a" stroke-width="2"/></pattern>
+<pattern id="j-rug" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#8c2a45"/><path d="M12 2L22 12L12 22L2 12Z" fill="none" stroke="#f4d58d" stroke-width="1.6"/></pattern>
+</defs>
+<rect width="640" height="400" fill="url(#j-bg)"/>
+<circle cx="320" cy="170" r="260" fill="url(#j-lamp)" opacity=".5"/>
+<!-- نافذة قوس -->
+<path d="M262 322V118A58 58 0 0 1 378 118V322Z" fill="#120a2c" stroke="#c9a14a" stroke-width="6"/>
+<circle cx="320" cy="116" r="24" fill="#f4d58d" opacity=".25" filter="url(#gl)"/><circle cx="320" cy="116" r="20" fill="#f4d58d"/><circle cx="330" cy="110" r="18" fill="#120a2c"/>
+<g fill="#f4d58d"><circle class="tw" cx="292" cy="190" r="2.6"/><circle class="tw" style="animation-delay:-1s" cx="346" cy="160" r="2"/><circle class="tw" cx="318" cy="230" r="2.6"/><circle class="tw" style="animation-delay:-1.8s" cx="350" cy="250" r="2"/><circle class="tw" cx="284" cy="132" r="2"/></g>
+<path d="M320 60V322M262 190H378" stroke="#c9a14a" stroke-width="2" opacity=".5"/>
+<!-- خزائن الكتب -->
+<g><rect x="12" y="50" width="212" height="272" rx="6" fill="#2a150c"/><rect x="22" y="60" width="192" height="252" fill="url(#j-bk)"/><rect x="20" y="142" width="196" height="8" fill="#4a2a18"/><rect x="20" y="226" width="196" height="8" fill="#4a2a18"/><rect x="12" y="44" width="212" height="12" rx="3" fill="#5a3320"/></g>
+<g><rect x="416" y="50" width="212" height="272" rx="6" fill="#2a150c"/><rect x="426" y="60" width="192" height="252" fill="url(#j-bk)"/><rect x="424" y="142" width="196" height="8" fill="#4a2a18"/><rect x="424" y="226" width="196" height="8" fill="#4a2a18"/><rect x="416" y="44" width="212" height="12" rx="3" fill="#5a3320"/></g>
+<!-- مصابيح معلّقة -->
+<g><path d="M232 0V44M408 0V54" stroke="#c9a14a" stroke-width="2"/><g class="fl"><circle cx="232" cy="60" r="34" fill="#ffd98a" opacity=".45" filter="url(#gl)"/><path d="M222 44h20l6 14q0 18-16 18t-16-18z" fill="#ffd98a" stroke="#c9a14a" stroke-width="2"/></g><g class="fl" style="animation-delay:-.8s"><circle cx="408" cy="70" r="34" fill="#ffd98a" opacity=".45" filter="url(#gl)"/><path d="M398 54h20l6 14q0 18-16 18t-16-18z" fill="#ffd98a" stroke="#c9a14a" stroke-width="2"/></g></g>
+<!-- كتب عائمة وحروف -->
+<g class="fy"><g transform="translate(236 150) rotate(-14)"><rect width="34" height="24" rx="2" fill="#c4456b"/><rect x="3" y="3" width="28" height="18" fill="#f6ead0"/><path d="M17 3V21" stroke="#c9a14a"/></g></g>
+<g class="fy" style="animation-delay:-1.4s"><g transform="translate(372 120) rotate(12)"><rect width="34" height="24" rx="2" fill="#2f8f9d"/><rect x="3" y="3" width="28" height="18" fill="#f6ead0"/><path d="M17 3V21" stroke="#c9a14a"/></g></g>
+<g font-family="Reem Kufi,Tahoma,sans-serif" fill="#f4d58d" text-anchor="middle">
+<g filter="url(#gs)" opacity=".8"><text x="250" y="110" font-size="42">ش</text><text x="396" y="96" font-size="38">ع</text><text x="452" y="172" font-size="26">ر</text><text x="190" y="190" font-size="26">ب</text></g>
+<g class="fy"><text x="250" y="110" font-size="42">ش</text></g><g class="fy" style="animation-delay:-1s"><text x="396" y="96" font-size="38">ع</text></g><text x="452" y="172" font-size="26" opacity=".8">ر</text><text x="190" y="190" font-size="26" opacity=".8">ب</text>
+</g>
+<!-- أرضية وسجادة -->
+<rect y="322" width="640" height="78" fill="#1a0c22"/><rect y="320" width="640" height="5" fill="#c9a14a" opacity=".55"/>
+<ellipse cx="320" cy="366" rx="230" ry="26" fill="url(#j-rug)"/><ellipse cx="320" cy="366" rx="230" ry="26" fill="none" stroke="#f4d58d" stroke-width="3"/>
+<!-- جود -->
+<g>
+<ellipse cx="320" cy="344" rx="46" ry="8" fill="#000" opacity=".35"/>
+<path d="M286 342V284Q286 258 320 258Q354 258 354 284V342Z" fill="#2f8f9d"/><path d="M286 304H354" stroke="#1f6e7a" stroke-width="3"/><path d="M296 262Q320 276 344 262" stroke="#f4d58d" stroke-width="3" fill="none"/>
+<path d="M288 232Q288 202 320 202Q352 202 352 232V272Q336 252 320 252Q304 252 288 272Z" fill="#241038"/>
+<circle cx="320" cy="236" r="22" fill="#f1c08a"/><path d="M296 230Q320 210 344 230Q342 210 320 208Q298 210 296 230Z" fill="#241038"/>
+<circle cx="311" cy="239" r="2.8" fill="#241038"/><circle cx="329" cy="239" r="2.8" fill="#241038"/><circle cx="305" cy="246" r="4" fill="#ff8aa6" opacity=".6"/><circle cx="335" cy="246" r="4" fill="#ff8aa6" opacity=".6"/><path d="M314 248Q320 253 326 248" stroke="#b5533c" stroke-width="2" fill="none"/>
+<path d="M288 296L292 314M352 296L348 314" stroke="#f1c08a" stroke-width="10" stroke-linecap="round"/>
+<path d="M290 296L320 306L350 296L350 322L320 332L290 322Z" fill="#f6ead0" stroke="#c9a14a" stroke-width="2.5"/><path d="M320 306V332" stroke="#c9a14a" stroke-width="2"/><path d="M296 304l18 5M296 312l18 5M326 309l18-5M326 317l18-5" stroke="#8a6a3a" stroke-width="1.6"/>
+<g fill="#f4d58d" class="tw"><circle cx="304" cy="292" r="2"/><circle cx="338" cy="288" r="2.4"/><circle cx="322" cy="282" r="1.8"/></g>
+</g>
+<!-- واجهة -->
+<g font-family="Tajawal,Tahoma,sans-serif" font-weight="700"><rect x="14" y="14" width="170" height="30" rx="15" fill="#120a2c" opacity=".85" stroke="#c9a14a" stroke-opacity=".6"/><text x="99" y="35" font-size="15" fill="#f4d58d" text-anchor="middle">الأبيات ٣ / ٧</text>
+<rect x="506" y="14" width="120" height="30" rx="15" fill="#120a2c" opacity=".85" stroke="#c9a14a" stroke-opacity=".6"/><text x="566" y="35" font-size="15" fill="#f4d58d" text-anchor="middle">بيت القصيد</text></g>
+<rect width="640" height="400" fill="url(#vig)"/>
+</symbol>
+
+<!-- ================= توتا البسكوتة ================= -->
+<symbol id="toota" viewBox="0 0 640 400">
+<defs>
+<linearGradient id="t-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf7a"/><stop offset=".6" stop-color="#ff9a6a"/><stop offset="1" stop-color="#ff6f8a"/></linearGradient>
+<radialGradient id="t-bis" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#f6d49a"/><stop offset="1" stop-color="#c98a48"/></radialGradient>
+<radialGradient id="t-sun"><stop offset="0" stop-color="#fff6d0"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="400" fill="url(#t-bg)"/>
+<circle cx="470" cy="110" r="150" fill="url(#t-sun)" opacity=".8"/>
+<g fill="#fff" opacity=".9"><g class="dr"><ellipse cx="110" cy="72" rx="54" ry="15"/><ellipse cx="140" cy="58" rx="32" ry="13"/></g><g class="dr" style="animation-duration:60s"><ellipse cx="520" cy="150" rx="42" ry="11"/><ellipse cx="542" cy="141" rx="22" ry="9"/></g></g>
+<!-- تلال بسكويت بعيدة -->
+<g><ellipse cx="90" cy="300" rx="150" ry="90" fill="#b9753c"/><ellipse cx="400" cy="320" rx="200" ry="100" fill="#a8672f"/><ellipse cx="610" cy="300" rx="140" ry="82" fill="#b9753c"/>
+<g fill="#4a230d"><circle cx="70" cy="240" r="7"/><circle cx="120" cy="262" r="6"/><circle cx="360" cy="248" r="8"/><circle cx="430" cy="270" r="6"/><circle cx="590" cy="250" r="7"/></g></g>
+<!-- نجوم وقلوب -->
+<g fill="#fff3c2"><path class="tw" d="M70 170l6 12 13 2-10 9 3 13-12-7-12 7 3-13-10-9 13-2z"/><path class="tw" style="animation-delay:-1s" d="M580 70l5 10 11 2-8 8 2 11-10-6-10 6 2-11-8-8 11-2z"/><path class="tw" style="animation-delay:-1.6s" d="M240 120l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z"/></g>
+<g fill="#ff3d78" class="fy"><path d="M440 90c-6-12-24-4-14 10l14 14 14-14c10-14-8-22-14-10z"/></g>
+<!-- منصات بسكويت مع صوص الشوكولاتة -->
+<g>
+<ellipse cx="116" cy="352" rx="118" ry="36" fill="url(#t-bis)"/><path d="M0 346Q20 334 40 346T80 344T120 348T160 342T200 346T236 344V334Q200 318 120 318T0 332Z" fill="#5a2a14"/><g fill="#5a2a14"><path d="M30 344v14q0 6 6 0v-14zM110 346v20q0 7 7 0v-20zM196 344v12q0 6 6 0v-12z"/></g>
+<ellipse cx="324" cy="350" rx="140" ry="40" fill="url(#t-bis)"/><path d="M190 342Q220 322 260 332T330 324T400 332T458 338V342Q420 324 324 322T190 342Z" fill="#5a2a14"/><g fill="#5a2a14"><path d="M236 336v16q0 7 7 0v-16zM330 330v22q0 7 7 0v-22zM410 336v14q0 6 6 0v-14z"/></g>
+<ellipse cx="548" cy="372" rx="112" ry="34" fill="url(#t-bis)"/><path d="M440 366Q470 348 520 356T600 352T660 360V366Q600 346 548 346T440 366Z" fill="#5a2a14"/>
+<g fill="#ffd1dc"><circle cx="70" cy="334" r="3"/><circle cx="150" cy="330" r="3"/><circle cx="282" cy="330" r="3"/><circle cx="376" cy="334" r="3"/><circle cx="520" cy="356" r="3"/></g>
+</g>
+<!-- بسكويتات عائمة (عملات) -->
+<g class="fy"><circle cx="470" cy="214" r="26" fill="url(#t-bis)"/><g fill="#4a230d"><circle cx="462" cy="208" r="4"/><circle cx="480" cy="218" r="4"/><circle cx="468" cy="226" r="3"/></g></g>
+<g class="fy" style="animation-delay:-1s"><circle cx="520" cy="262" r="20" fill="url(#t-bis)"/><g fill="#4a230d"><circle cx="514" cy="258" r="3"/><circle cx="526" cy="266" r="3"/></g></g>
+<g class="fy" style="animation-delay:-2s"><circle cx="190" cy="236" r="20" fill="url(#t-bis)"/><g fill="#4a230d"><circle cx="184" cy="232" r="3"/><circle cx="196" cy="240" r="3"/></g></g>
+<!-- توتا -->
+<g class="fy" style="animation-duration:2.4s">
+<ellipse cx="322" cy="326" rx="40" ry="6" fill="#000" opacity=".18"/>
+<path d="M356 300Q408 296 404 252Q402 236 388 244" stroke="#f08a24" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M398 262l-8 3M402 248l-9 2" stroke="#fff3d0" stroke-width="4" stroke-linecap="round"/>
+<rect x="298" y="280" width="16" height="44" rx="7" fill="#f1c08a"/><rect x="330" y="280" width="16" height="44" rx="7" fill="#f1c08a"/>
+<rect x="294" y="316" width="22" height="11" rx="5" fill="#7a3b1a"/><rect x="326" y="316" width="22" height="11" rx="5" fill="#7a3b1a"/>
+<rect x="288" y="228" width="64" height="64" rx="19" fill="#ff5f8b"/><rect x="288" y="264" width="64" height="9" fill="#fff" opacity=".45"/><circle cx="320" cy="250" r="6" fill="#fff3a8"/>
+<path d="M290 242L268 264" stroke="#f1c08a" stroke-width="12" stroke-linecap="round"/><path d="M350 242L374 226" stroke="#f1c08a" stroke-width="12" stroke-linecap="round"/>
+<circle cx="380" cy="222" r="14" fill="url(#t-bis)"/><g fill="#4a230d"><circle cx="375" cy="218" r="2.5"/><circle cx="385" cy="226" r="2.5"/></g>
+<path d="M280 188L272 142L306 164Z" fill="#f08a24"/><path d="M360 188L368 142L334 164Z" fill="#f08a24"/>
+<path d="M286 182L282 156L302 170Z" fill="#ffb7c9"/><path d="M354 182L358 156L338 170Z" fill="#ffb7c9"/>
+<circle cx="320" cy="198" r="46" fill="#f5c898"/>
+<path d="M274 198Q274 148 320 148Q366 148 366 198Q352 172 320 172Q288 172 274 198Z" fill="#f08a24"/>
+<path d="M275 202Q266 236 280 254M365 202Q374 236 360 254" stroke="#f08a24" stroke-width="13" fill="none" stroke-linecap="round"/>
+<ellipse cx="302" cy="206" rx="9" ry="11" fill="#2a1408"/><ellipse cx="338" cy="206" rx="9" ry="11" fill="#2a1408"/>
+<circle cx="305" cy="202" r="3.4" fill="#fff"/><circle cx="341" cy="202" r="3.4" fill="#fff"/><circle cx="299" cy="210" r="1.8" fill="#fff"/><circle cx="335" cy="210" r="1.8" fill="#fff"/>
+<circle cx="288" cy="221" r="6.5" fill="#ff7a9e" opacity=".7"/><circle cx="352" cy="221" r="6.5" fill="#ff7a9e" opacity=".7"/>
+<path d="M312 222Q320 231 328 222" stroke="#b5533c" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M316 216l4 3 4-3" fill="#e08a7a"/>
+<path d="M298 244Q320 252 342 244" stroke="#c9a14a" stroke-width="4" fill="none"/><circle cx="320" cy="252" r="5" fill="#f7c52c" stroke="#b8860b" stroke-width="1.5"/>
+</g>
+<!-- واجهة -->
+<g transform="translate(16 14) scale(.75)" fill="#ff3d78"><use href="#heart"/><use href="#heart" x="40"/><use href="#heart" x="80" fill="#ffc2d2"/></g>
+<g font-family="Tajawal,Tahoma,sans-serif" font-weight="800"><rect x="508" y="14" width="118" height="32" rx="16" fill="#5a2a14" opacity=".85"/><circle cx="530" cy="30" r="10" fill="url(#t-bis)"/><text x="552" y="37" font-size="18" fill="#fff3d0">× ١٢</text></g>
+<rect width="640" height="400" fill="url(#vig)" opacity=".7"/>
+</symbol>
+
+<!-- ================= Devil's Vaudeville ================= -->
+<symbol id="devil" viewBox="0 0 640 400">
+<defs>
+<pattern id="d-stripe" width="64" height="400" patternUnits="userSpaceOnUse"><rect width="32" height="400" fill="#7d1a28"/><rect x="32" width="32" height="400" fill="#4f0e17"/></pattern>
+<radialGradient id="d-spot" cx=".5" cy=".55" r=".55"><stop offset="0" stop-color="#fff3cc" stop-opacity=".95"/><stop offset=".6" stop-color="#ffe19a" stop-opacity=".3"/><stop offset="1" stop-color="#ffe19a" stop-opacity="0"/></radialGradient>
+<pattern id="d-check" width="48" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#efe4c8"/><rect x="24" width="24" height="12" fill="#1b0b0e"/><rect y="12" width="24" height="12" fill="#1b0b0e"/><rect x="24" y="12" width="24" height="12" fill="#efe4c8"/></pattern>
+<linearGradient id="d-cur" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a0912"/><stop offset=".3" stop-color="#b02434"/><stop offset=".55" stop-color="#6a0f1d"/><stop offset=".8" stop-color="#a82131"/><stop offset="1" stop-color="#4a0912"/></linearGradient>
+<linearGradient id="d-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c0" stop-opacity=".5"/><stop offset="1" stop-color="#fff0c0" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="url(#d-stripe)"/>
+<ellipse cx="320" cy="236" rx="270" ry="196" fill="url(#d-spot)"/>
+<g fill="url(#d-beam)"><path d="M180 36L90 330H250Z"/><path d="M460 36L390 330H550Z"/><path d="M320 36L260 330H380Z" opacity=".7"/></g>
+<!-- أرضية -->
+<rect y="300" width="640" height="100" fill="#1b0b0e"/><path d="M70 300H570L660 400H-20Z" fill="url(#d-check)"/><rect y="296" width="640" height="8" fill="#3a1a10"/>
+<!-- ستائر -->
+<path d="M0 0H176Q124 120 156 304H0Z" fill="url(#d-cur)"/><path d="M640 0H464Q516 120 484 304H640Z" fill="url(#d-cur)"/>
+<g stroke="#2e050c" stroke-width="3" opacity=".5" fill="none"><path d="M36 0Q16 150 34 300M84 0Q60 150 80 300M128 0Q100 150 120 300M604 0Q624 150 606 300M556 0Q580 150 560 300M512 0Q540 150 520 300"/></g>
+<g fill="#d8a937"><rect x="0" y="296" width="160" height="6"/><rect x="480" y="296" width="160" height="6"/></g>
+<path d="M0 0H640V38Q480 80 320 38T0 38Z" fill="#3a0a12"/><path d="M0 38Q160 80 320 38T640 38" stroke="#d8a937" stroke-width="5" fill="none"/>
+<g fill="#d8a937"><circle cx="40" cy="52" r="7"/><circle cx="130" cy="62" r="7"/><circle cx="230" cy="56" r="7"/><circle cx="320" cy="46" r="7"/><circle cx="410" cy="56" r="7"/><circle cx="510" cy="62" r="7"/><circle cx="600" cy="52" r="7"/></g>
+<g fill="#ffe9a8" class="fl"><circle cx="70" cy="22" r="5"/><circle cx="150" cy="22" r="5"/><circle cx="230" cy="22" r="5"/><circle cx="320" cy="22" r="5"/><circle cx="410" cy="22" r="5"/><circle cx="490" cy="22" r="5"/><circle cx="570" cy="22" r="5"/></g>
+<!-- قناع مهرّج عائم (عدو أصلي) -->
+<g class="fy" style="animation-duration:4s"><g transform="translate(520 170)"><circle r="34" fill="#efe4c8" stroke="#1b0b0e" stroke-width="3"/><path d="M-34 -6L-20 -40L0 -28L20 -40L34 -6Z" fill="#b01c2c" stroke="#1b0b0e" stroke-width="3"/><circle cx="-12" cy="2" r="6" fill="#1b0b0e"/><circle cx="12" cy="2" r="6" fill="#1b0b0e"/><path d="M-16 16Q0 32 16 16" stroke="#b01c2c" stroke-width="4" fill="none"/><circle cx="-20" cy="-40" r="5" fill="#d8a937"/><circle cx="20" cy="-40" r="5" fill="#d8a937"/></g></g>
+<!-- مدير السيرك -->
+<g>
+<ellipse cx="320" cy="326" rx="64" ry="10" fill="#000" opacity=".45"/>
+<rect x="290" y="272" width="18" height="52" fill="#1a1a1a"/><rect x="332" y="272" width="18" height="52" fill="#1a1a1a"/><ellipse cx="296" cy="324" rx="19" ry="6" fill="#0d0d0d"/><ellipse cx="344" cy="324" rx="19" ry="6" fill="#0d0d0d"/>
+<path d="M276 212Q276 190 320 190Q364 190 364 212V284H276Z" fill="#b01c2c"/><path d="M276 212Q276 190 320 190V284H276Z" fill="#8c1422"/>
+<path d="M304 190L320 234L336 190Z" fill="#f6ead0"/><path d="M310 200L320 206L330 200V212L320 206L310 212Z" fill="#111"/>
+<g fill="#d8a937"><circle cx="320" cy="248" r="3"/><circle cx="320" cy="264" r="3"/></g>
+<path d="M276 210L248 252" stroke="#b01c2c" stroke-width="17" stroke-linecap="round"/><circle cx="244" cy="258" r="10" fill="#f6ead0"/>
+<path d="M364 210L396 238" stroke="#b01c2c" stroke-width="17" stroke-linecap="round"/><circle cx="400" cy="242" r="10" fill="#f6ead0"/><path d="M400 242L432 178" stroke="#d8a937" stroke-width="5" stroke-linecap="round"/><circle cx="434" cy="174" r="8" fill="#d8a937"/>
+<ellipse cx="320" cy="164" rx="30" ry="34" fill="#f2e0c0"/>
+<path d="M294 136L280 98L308 124Z" fill="#7d1a28"/><path d="M346 136L360 98L332 124Z" fill="#7d1a28"/>
+<rect x="288" y="102" width="64" height="34" fill="#141414"/><rect x="274" y="132" width="92" height="10" rx="4" fill="#141414"/><rect x="288" y="124" width="64" height="8" fill="#b01c2c"/>
+<ellipse cx="308" cy="160" rx="5" ry="7" fill="#111"/><ellipse cx="332" cy="160" rx="5" ry="7" fill="#111"/><path d="M300 150L314 155M340 150L326 155" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<path d="M298 176Q320 198 342 176Q320 184 298 176Z" fill="#7d1a28"/><path d="M303 177l4 6 4-6M329 177l4 6 4-6" stroke="#fff" stroke-width="1.5" fill="none"/>
+<path d="M294 170Q320 184 346 170" stroke="#141414" stroke-width="3" fill="none"/>
+</g>
+<!-- واجهة: بطاقات الصحة + شريط الزعيم -->
+<g font-family="Tajawal,Tahoma,sans-serif" font-weight="800">
+<g transform="translate(18 332)"><rect width="34" height="48" rx="5" fill="#f6ead0" stroke="#1b0b0e" stroke-width="2"/><text x="17" y="32" font-size="26" fill="#b01c2c" text-anchor="middle">♥</text>
+<g transform="translate(42 0)"><rect width="34" height="48" rx="5" fill="#f6ead0" stroke="#1b0b0e" stroke-width="2"/><text x="17" y="32" font-size="26" fill="#b01c2c" text-anchor="middle">♥</text></g>
+<g transform="translate(84 0)"><rect width="34" height="48" rx="5" fill="#f6ead0" stroke="#1b0b0e" stroke-width="2" opacity=".5"/><text x="17" y="32" font-size="26" fill="#1b0b0e" text-anchor="middle" opacity=".5">♠</text></g></g>
+<rect x="190" y="14" width="260" height="14" rx="7" fill="#1b0b0e" stroke="#d8a937" stroke-width="2"/><rect x="194" y="18" width="190" height="6" rx="3" fill="#e0485c"/><text x="320" y="46" font-size="13" fill="#f6ead0" text-anchor="middle" letter-spacing="3">THE RINGMASTER</text>
+</g>
+<!-- تأثير فيلم قديم -->
+<rect width="640" height="400" fill="#3a1a00" opacity=".14"/>
+<g stroke="#fff" stroke-opacity=".08"><path d="M110 0V400M432 0V400M570 0V400"/></g>
+<rect width="640" height="400" filter="url(#gr)" opacity=".22"/>
+<rect width="640" height="400" fill="url(#vig)"/>
+<rect x="6" y="6" width="628" height="388" fill="none" stroke="#1b0b0e" stroke-width="12" opacity=".7"/>
+</symbol>
+</defs>
+</svg>
+
+<header><div class="w bar"><a class="brand" href="#top"><i></i>ركن الألعاب</a><nav><a href="#games">الألعاب</a><a href="#why">المميزات</a><a href="#how">كيف تلعب</a><a href="#faq">أسئلة شائعة</a></nav><a class="hbtn" href="#games">العب الآن</a></div></header>
+
+<main id="top" class="w">
+
+<section class="hero">
+<div>
+<span class="eyebrow">مجانًا وبدون تثبيت</span>
+<h1>ألعاب عربية <em>تفتحها</em> وتلعب فورًا</h1>
+<p>مجموعة ألعاب مجانية تعمل على الجوال والكمبيوتر من المتصفح، بدون تثبيت وبدون حساب.</p>
+<div class="cta"><a class="btn" href="#games">استعرض الألعاب</a><a class="btn ghost" href="farm.html">ابدأ بمزرعة الوادي</a></div>
+<div class="mini"><div><b>5</b>ألعاب</div><div><b>مجانًا</b>بدون اشتراك</div><div><b>جوال + كمبيوتر</b>تعمل على الاثنين</div></div>
+</div>
+<div class="show" role="region" aria-roledescription="carousel" aria-label="معرض الألعاب">
+<div class="stage">
+<a class="sl on" href="farm.html" aria-label="مزرعة الوادي"><img class="shot" src="img/farm.jpg" alt="" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#farm" width="640" height="400"/></svg><span class="cap"><span><b>مزرعة الوادي</b><small>مزرعة ومغامرات</small></span><span class="go">العب الآن</span></span></a>
+<a class="sl" href="last-lantern.html" aria-label="آخر فانوس"><img class="shot" src="img/last-lantern.jpg" alt="" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#lantern" width="640" height="400"/></svg><span class="cap"><span><b>آخر فانوس</b><small>أكشن ومنصّات بكسل</small></span><span class="go">العب الآن</span></span></a>
+<a class="sl" href="jood.html" aria-label="جود وخزائن الشعر"><img class="shot" src="img/jood.jpg" alt="" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#jood" width="640" height="400"/></svg><span class="cap"><span><b>جود وخزائن الشعر</b><small>مغامرة بين الكتب والشعر</small></span><span class="go">العب الآن</span></span></a>
+<a class="sl" href="toota.html" aria-label="توتا البسكوتة"><img class="shot" src="img/toota.jpg" alt="" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#toota" width="640" height="400"/></svg><span class="cap"><span><b>توتا البسكوتة</b><small>منصّات خفيفة</small></span><span class="go">العب الآن</span></span></a>
+<a class="sl" href="devils-vaudeville.html" aria-label="Devil's Vaudeville"><img class="shot" src="img/devils-vaudeville.jpg" alt="" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#devil" width="640" height="400"/></svg><span class="cap"><span><b>Devil's Vaudeville</b><small>أكشن على خشبة المسرح</small></span><span class="go">العب الآن</span></span></a>
+</div>
+<div class="dots"><button class="dot on" aria-label="مزرعة الوادي"></button><button class="dot" aria-label="آخر فانوس"></button><button class="dot" aria-label="جود وخزائن الشعر"></button><button class="dot" aria-label="توتا البسكوتة"></button><button class="dot" aria-label="Devil's Vaudeville"></button></div>
+</div>
+</section>
+
+<div class="band" aria-hidden="true"><div><span>مزرعة</span><span>أكشن</span><span>منصّات</span><span>شعر وكتب</span><span>مغامرات</span><span>بكسل</span><span>عربي</span><span>مزرعة</span><span>أكشن</span><span>منصّات</span><span>شعر وكتب</span><span>مغامرات</span><span>بكسل</span><span>عربي</span></div></div>
+
+<h2 class="s rv" id="games">الألعاب</h2>
+<p class="sub rv">اختر لعبتك وابدأ اللعب مباشرة.</p>
+<div class="chips rv" role="group" aria-label="تصفية الألعاب">
+<button class="chip" data-f="all" aria-pressed="true">الكل</button>
+<button class="chip" data-f="action" aria-pressed="false">أكشن</button>
+<button class="chip" data-f="adventure" aria-pressed="false">مغامرة</button>
+<button class="chip" data-f="platform" aria-pressed="false">منصّات</button>
+<button class="chip" data-f="farm" aria-pressed="false">مزرعة</button>
+</div>
+
+<div class="grid">
+
+<article class="card big rv" data-cat="farm adventure" style="--ac:#7fd05a">
+<div class="art"><span class="badge">مزرعة ومغامرات</span><span class="play"></span><img class="shot" src="img/farm.jpg" alt="لقطة من لعبة مزرعة الوادي" loading="lazy" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="صورة من لعبة مزرعة الوادي"><use href="#farm" width="640" height="400"/></svg></div>
+<div class="info">
+<h3>مزرعة الوادي</h3>
+<p>ازرع، اصطد، نقّب وطوّر مزرعتك في وادٍ مفتوح. لعبة مزرعة ومغامرات تأخذ وقتها معك وتكبر كلما لعبت أكثر.</p>
+<div class="tags"><span>مزرعة</span><span>مغامرات</span><span>عربي</span></div>
+<a class="btn" href="farm.html">العب الآن</a>
+</div>
+</article>
+
+<article class="card rv" data-cat="action platform" style="--ac:#ffc43a">
+<div class="art"><span class="badge">أكشن ومنصّات</span><span class="play"></span><img class="shot" src="img/last-lantern.jpg" alt="لقطة من لعبة آخر فانوس" loading="lazy" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="صورة من لعبة آخر فانوس"><use href="#lantern" width="640" height="400"/></svg></div>
+<div class="info">
+<h3>آخر فانوس</h3>
+<p>لعبة أكشن ومنصّات عربية بأسلوب البكسل، تقفز فيها وتواجه التحديات في ظلام يضيئه فانوس واحد.</p>
+<div class="tags"><span>أكشن</span><span>منصّات</span><span>بكسل</span></div>
+<a class="btn" href="last-lantern.html">العب الآن</a>
+</div>
+</article>
+
+<article class="card rv" data-cat="adventure" style="--ac:#f4d58d">
+<div class="art"><span class="badge">مغامرة وشعر</span><span class="play"></span><img class="shot" src="img/jood.jpg" alt="لقطة من لعبة جود وخزائن الشعر" loading="lazy" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="صورة من لعبة جود وخزائن الشعر"><use href="#jood" width="640" height="400"/></svg></div>
+<div class="info">
+<h3>جود وخزائن الشعر</h3>
+<p>رحلة جود بين الكتب وخزائن الشعر، لعبة جانبية ثنائية الأبعاد لمحبي القراءة والكلمة الجميلة.</p>
+<div class="tags"><span>مغامرة</span><span>شعر وكتب</span><span>عربي</span></div>
+<a class="btn" href="jood.html">العب الآن</a>
+</div>
+</article>
+
+<article class="card rv" data-cat="platform adventure" style="--ac:#ff8aa6">
+<div class="art"><span class="badge">منصّات خفيفة</span><span class="play"></span><img class="shot" src="img/toota.jpg" alt="لقطة من لعبة توتا البسكوتة" loading="lazy" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="صورة من لعبة توتا البسكوتة"><use href="#toota" width="640" height="400"/></svg></div>
+<div class="info">
+<h3>توتا البسكوتة</h3>
+<p>العب مع توتا البسكوتة في مغامرتها بين منصّات البسكويت. لعبة خفيفة تفتحها وتبدأ فورًا.</p>
+<div class="tags"><span>مغامرة</span><span>خفيفة</span><span>عربي</span></div>
+<a class="btn" href="toota.html">العب الآن</a>
+</div>
+</article>
+
+<article class="card rv" data-cat="action" style="--ac:#e0485c">
+<div class="art"><span class="badge">أكشن</span><span class="play"></span><img class="shot" src="img/devils-vaudeville.jpg" alt="لقطة من لعبة Devil's Vaudeville" loading="lazy" onerror="this.remove()"><svg class="c" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="صورة من لعبة Devil's Vaudeville"><use href="#devil" width="640" height="400"/></svg></div>
+<div class="info">
+<h3>Devil's Vaudeville</h3>
+<p>لعبة أكشن بأجواء مسرح المنوعات المظلم، ستائر حمراء وأضواء مسرح وتحديات تنتظرك على الخشبة.</p>
+<div class="tags"><span>أكشن</span><span>مسرح</span></div>
+<a class="btn" href="devils-vaudeville.html">العب الآن</a>
+</div>
+</article>
+
+</div>
+
+<h2 class="s rv" id="why">لماذا ركن الألعاب</h2>
+<div class="feat">
+<div class="rv"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><b>سريعة</b><span>تفتح اللعبة وتبدأ خلال ثوانٍ، بدون تحميل أو تثبيت.</span></div>
+<div class="rv"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b>تناسب الجوال</b><span>مصممة للعب باللمس، وتعمل كذلك على الكمبيوتر.</span></div>
+<div class="rv"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg><b>بروح عربية</b><span>قصص وأجواء وكلمات قريبة منك، من الشعر إلى المزرعة.</span></div>
+</div>
+
+<h2 class="s rv" id="how">كيف تلعب</h2>
+<div class="steps">
+<div class="rv"><span>1</span><b>اختر لعبة</b>اضغط على أي لعبة من القائمة وتفتح مباشرة في صفحتها.</div>
+<div class="rv"><span>2</span><b>لا تحتاج تثبيت</b>كل الألعاب تعمل من المتصفح، والأفضل أن تستخدم كروم.</div>
+<div class="rv"><span>3</span><b>على الجوال</b>إذا كانت اللعبة أفقية، أدر الشاشة قبل أن تبدأ.</div>
+</div>
+
+<h2 class="s rv" id="faq">أسئلة شائعة</h2>
+<div class="rv">
+<details><summary>هل الألعاب مجانية؟</summary><p>نعم، كل الألعاب مجانية بالكامل وبدون اشتراك أو حساب.</p></details>
+<details><summary>هل تعمل على الجوال؟</summary><p>نعم، تعمل على الجوال والكمبيوتر. بعض الألعاب أفضل بالوضع الأفقي على الجوال.</p></details>
+<details><summary>هل أحتاج لتثبيت شيء؟</summary><p>لا، تفتح اللعبة من المتصفح مباشرة وتبدأ اللعب.</p></details>
+<details><summary>أي متصفح أستخدم؟</summary><p>الألعاب مجرّبة على كروم، وهو الخيار الأفضل.</p></details>
+</div>
+
+<section class="final rv"><h2>جاهز تبدأ؟</h2><p>اختر لعبة وابدأ الآن، بدون تسجيل وبدون انتظار.</p><a class="btn" href="#games">اختر لعبتك</a></section>
+</main>
+
+<div class="w"><footer><span>ركن الألعاب — ألعاب عربية مجانية</span><nav aria-label="الألعاب"><a href="farm.html">مزرعة الوادي</a><a href="last-lantern.html">آخر فانوس</a><a href="jood.html">جود</a><a href="toota.html">توتا</a><a href="devils-vaudeville.html">Devil's Vaudeville</a></nav></footer></div>
+
+<script>
+(function(){
+var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('.card');
+chips.forEach(function(c){c.addEventListener('click',function(){
+chips.forEach(function(x){x.setAttribute('aria-pressed',x===c)});
+var f=c.dataset.f,first=true;
+cards.forEach(function(k){var show=f==='all'||k.dataset.cat.split(' ').indexOf(f)>-1;k.hidden=!show;k.classList.remove('big');
+if(show&&first){first=false;k.classList.add('big')}});
+})});
+var sl=document.querySelectorAll('.sl'),dots=document.querySelectorAll('.dot'),cur=0,tm,show=document.querySelector('.show');
+function go(i){cur=(i+sl.length)%sl.length;sl.forEach(function(s,n){s.classList.toggle('on',n===cur)});dots.forEach(function(d,n){d.classList.toggle('on',n===cur)})}
+function run(){clearInterval(tm);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)tm=setInterval(function(){go(cur+1)},4800)}
+dots.forEach(function(d,n){d.addEventListener('click',function(){go(n);run()})});
+if(show){show.addEventListener('mouseenter',function(){clearInterval(tm)});show.addEventListener('mouseleave',run);run()}
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}
+else{els.forEach(function(e){e.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
